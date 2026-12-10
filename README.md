@@ -7,3 +7,5 @@ Dashboard native Java, lima tab bawah, kartu ringkasan, filter periode, tanpa da
 V4: navigasi ikon vektor native, akses cepat, ikon launcher, header dan filter baru. Build belum diuji.
 
 V7: laporan laba rugi, arus kas, posisi keuangan, privasi nominal dan batas tanggal. Memerlukan plugin V6 WIB. Build dan server belum diuji.
+
+Kompatibilitas: plugin ISUDETI V7 WIB FINANCE FIX tanpa perubahan. APK mengirim from/to tahunan otomatis ke executive/report.
