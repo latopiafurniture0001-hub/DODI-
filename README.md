@@ -3,3 +3,5 @@ Upload isi folder ini ke repository GitHub privat, jalankan Actions > Build Andr
 
 ## Pembaruan UI
 Dashboard native Java, lima tab bawah, kartu ringkasan, filter periode, tanpa data dummy. API tetap sama. Aset, total kekayaan, pembagian keuntungan, AI, PDF dan rincian AR belum tersedia. Build Android dan koneksi server belum diuji lokal.
+
+V4: navigasi ikon vektor native, akses cepat, ikon launcher, header dan filter baru. Build belum diuji.
