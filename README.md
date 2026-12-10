@@ -9,3 +9,5 @@ V4: navigasi ikon vektor native, akses cepat, ikon launcher, header dan filter b
 V7: laporan laba rugi, arus kas, posisi keuangan, privasi nominal dan batas tanggal. Memerlukan plugin V6 WIB. Build dan server belum diuji.
 
 Kompatibilitas: plugin ISUDETI V7 WIB FINANCE FIX tanpa perubahan. APK mengirim from/to tahunan otomatis ke executive/report.
+
+V9: APK only, API V7 unchanged. Audit details in Account. Annual reports and current balances remain distinct. No unsupported feature cards.
